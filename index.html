@@ -3,373 +3,171 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b0d10">
-
-  <title>Nil Kadakal — Software, Data & AI</title>
-  <meta name="description" content="Portfolio of Nil Kadakal, a Computer Science and Engineering student building practical AI systems, data products and backend software.">
+  <meta name="theme-color" content="#090d12">
+  <title>Nil Kadakal | Software Engineering, AI & Product</title>
+  <meta name="description" content="Nil Kadakal is a Computer Science and Engineering student at Sabancı University. Explore her experience at Oyak Renault, Akbank, Microsoft and Finnovation, plus software, AI and product projects.">
+  <meta name="author" content="Nil Kadakal">
+  <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://nilkadakal.github.io/">
-
-  <meta property="og:type" content="website">
+  <meta property="og:type" content="profile">
   <meta property="og:url" content="https://nilkadakal.github.io/">
-  <meta property="og:title" content="Nil Kadakal — Software, Data & AI">
-  <meta property="og:description" content="Practical AI systems, data products and thoughtful software.">
-  <meta property="og:image" content="https://nilkadakal.github.io/nil.JPG">
+  <meta property="og:title" content="Nil Kadakal | Software Engineering, AI & Product">
+  <meta property="og:description" content="Engineering experience, selected software projects and the work beyond the code.">
+  <meta property="og:image" content="https://nilkadakal.github.io/assets/nil-portrait.jpg">
+  <meta property="og:image:alt" content="Nil Kadakal speaking at a university event">
   <meta name="twitter:card" content="summary_large_image">
-
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=3.0">
-
+  <link rel="stylesheet" href="style.css?v=5.0">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Nil Kadakal",
+    "@type": "ProfilePage",
+    "@id": "https://nilkadakal.github.io/#profile",
     "url": "https://nilkadakal.github.io/",
-    "image": "https://nilkadakal.github.io/nil.JPG",
-    "jobTitle": "Computer Science and Engineering Student",
-    "alumniOf": {
-      "@type": "CollegeOrUniversity",
-      "name": "Sabancı University"
-    },
-    "sameAs": [
-      "https://www.linkedin.com/in/nilkadakal/",
-      "https://github.com/NilKadakal"
-    ]
+    "name": "Nil Kadakal | Software Engineering, AI & Product",
+    "mainEntity": {
+      "@type": "Person",
+      "@id": "https://nilkadakal.github.io/#nil-kadakal",
+      "name": "Nil Kadakal",
+      "url": "https://nilkadakal.github.io/",
+      "image": "https://nilkadakal.github.io/assets/nil-portrait.jpg",
+      "description": "Computer Science and Engineering student at Sabancı University with experience in backend engineering, artificial intelligence and workflow automation.",
+      "affiliation": { "@type": "CollegeOrUniversity", "name": "Sabancı University" },
+      "sameAs": ["https://www.linkedin.com/in/nilkadakal/", "https://github.com/NilKadakal"]
+    }
   }
   </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-
+  <div id="scroll-progress" aria-hidden="true"></div>
   <canvas id="code-background" aria-hidden="true"></canvas>
-  <div class="background-grid" aria-hidden="true"></div>
-  <div class="background-glow" aria-hidden="true"></div>
-  <div class="background-vignette" aria-hidden="true"></div>
-  <div class="background-noise" aria-hidden="true"></div>
+  <div class="ambient-grid" aria-hidden="true"></div>
+  <div class="ambient-vignette" aria-hidden="true"></div>
 
   <header class="site-header" id="top">
-    <nav class="nav shell" aria-label="Primary navigation">
-      <a class="brand" href="#top" aria-label="Nil Kadakal home">
-        <span class="brand-mark">NK</span>
-        <span class="brand-name">Nil Kadakal</span>
-      </a>
-
-      <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links">
-        <span class="sr-only">Toggle menu</span>
-        <span></span><span></span>
-      </button>
-
-      <div class="nav-links" id="nav-links">
-        <a href="#work">Work</a>
+    <nav class="nav shell" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Nil Kadakal — home"><span class="brand-glyph">n<span>.</span></span><span class="brand-divider"></span><span class="brand-caption">Nil Kadakal<span> / portfolio</span></span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-links" aria-label="Open navigation"><span></span><span></span></button>
+      <div class="nav-links" id="primary-links">
         <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#beyond">Activities</a>
         <a href="#about">About</a>
-        <a href="#contact">Contact</a>
       </div>
-
-      <a class="nav-cta" href="mailto:nilkadakal01@gmail.com">Let’s talk <span>↗</span></a>
+      <a class="nav-contact" href="mailto:nilkadakal01@gmail.com">Get in touch <span aria-hidden="true">↗</span></a>
     </nav>
   </header>
 
   <main id="main">
-    <section class="hero shell">
-      <div class="hero-copy reveal">
-        <div class="profile-chip" aria-label="Profile preview">
-          <img src="assets/nil-portrait.jpg" alt="Portrait of Nil Kadakal">
-          <div>
-            <strong>Nil Kadakal</strong>
-            <span>Software, Data & AI</span>
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <div class="hero-copy" data-reveal>
+          <p class="overline hero-overline"><span class="signal" aria-hidden="true"></span> HELLO, I'M NIL KADAKAL <span class="overline-break">/ ISTANBUL, TR</span></p>
+          <h1 id="hero-title">Ideas are good.<br><span class="soft-italic">Building them</span><br>is better<span class="period">.</span></h1>
+          <p class="hero-description">Computer Science & Engineering student at Sabancı University. I work at the intersection of <strong>software engineering, AI and real-world problem solving</strong> — from backend systems to products people actually use.</p>
+          <div class="hero-actions">
+            <a href="#projects" class="button button-solid">Explore my work <span aria-hidden="true">↗</span></a>
+            <a href="#experience" class="button button-text">Experience <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-facts" aria-label="Quick facts">
+            <div><span class="fact-label">RECENTLY</span><strong>Oyak Renault</strong><small>Digital Systems Internship</small></div>
+            <div><span class="fact-label">STUDYING</span><strong>Computer Science</strong><small>+ Decision and Behavior</small></div>
+            <div><span class="fact-label">FOCUS</span><strong>Backend · AI</strong><small>Automation · Product</small></div>
           </div>
         </div>
-        <p class="eyebrow"><span></span> Computer Science & Engineering · Istanbul</p>
-        <h1>I build software that turns complex ideas into <em>useful systems.</em></h1>
-        <p class="hero-intro">I’m Nil — a Computer Science and Engineering student at Sabancı University, focused on practical AI, data products and backend engineering.</p>
-
-        <div class="hero-actions">
-          <a class="button button-primary" href="#work">Explore selected work <span>↓</span></a>
-          <a class="button button-quiet" href="https://github.com/NilKadakal" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a>
-          <a class="button button-quiet" href="https://www.linkedin.com/in/nilkadakal/" target="_blank" rel="noopener noreferrer">LinkedIn <span>↗</span></a>
-        </div>
-
-        <div class="hero-meta" aria-label="Current profile information">
-          <div>
-            <span>Currently</span>
-            <strong>Akbank</strong>
-            <small>Digital Identity & Open Banking</small>
-          </div>
-          <div>
-            <span>Recent build</span>
-            <strong>Local RAG Assistant</strong>
-            <small>Microsoft AI Innovators</small>
-          </div>
-          <div>
-            <span>Education</span>
-            <strong>Sabancı University</strong>
-            <small>CSE + Business Analytics</small>
-          </div>
+        <div class="hero-visual" data-reveal style="--reveal-delay:140ms">
+          <div class="portrait-outline" aria-hidden="true"></div>
+          <figure class="portrait-card">
+            <img src="assets/nil-portrait.jpg" alt="Nil Kadakal speaking at an Industrial Engineering Society event" width="770" height="965" fetchpriority="high">
+            <figcaption><span class="caption-index">01 / REAL PEOPLE, REAL IMPACT</span><span>On stage at IES <span aria-hidden="true">↗</span></span></figcaption>
+          </figure>
+          <div class="portrait-side-label" aria-hidden="true">ENGINEERING · CURIOSITY · IMPACT</div>
+          <div class="portrait-coordinate" aria-hidden="true">[ 40.8907° N / 29.3795° E ]</div>
         </div>
       </div>
-
-      <aside class="hero-code reveal" aria-label="Developer profile code sample">
-        <div class="code-window">
-          <div class="code-window-header">
-            <div class="window-controls" aria-hidden="true"><i></i><i></i><i></i></div>
-            <span>profile.ts</span>
-            <span class="code-status"><i></i> available</span>
-          </div>
-          <div class="code-content" aria-hidden="true">
-            <div><span class="line-no">01</span><span class="token-keyword">type</span> <span class="token-type">Engineer</span> = {</div>
-            <div><span class="line-no">02</span>&nbsp;&nbsp;<span class="token-property">name</span>: <span class="token-string">"Nil Kadakal"</span>,</div>
-            <div><span class="line-no">03</span>&nbsp;&nbsp;<span class="token-property">focus</span>: [</div>
-            <div><span class="line-no">04</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="token-string">"AI systems"</span>,</div>
-            <div><span class="line-no">05</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="token-string">"data products"</span>,</div>
-            <div><span class="line-no">06</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="token-string">"backend engineering"</span></div>
-            <div><span class="line-no">07</span>&nbsp;&nbsp;],</div>
-            <div><span class="line-no">08</span>&nbsp;&nbsp;<span class="token-property">approach</span>: <span class="token-string">"build → test → refine"</span>,</div>
-            <div><span class="line-no">09</span>&nbsp;&nbsp;<span class="token-property">curious</span>: <span class="token-boolean">true</span></div>
-            <div><span class="line-no">10</span>};</div>
-          </div>
-          <div class="code-output">
-            <span class="prompt">$</span>
-            <span id="typed-output">shipping thoughtful software</span><span class="typing-cursor" aria-hidden="true"></span>
-          </div>
-        </div>
-
-        <div class="activity-card">
-          <div class="activity-heading">
-            <span>Working principles</span>
-            <span class="activity-pulse">live</span>
-          </div>
-          <ul>
-            <li><span>01</span><p><strong>Understand the problem</strong><small>before choosing the stack</small></p></li>
-            <li><span>02</span><p><strong>Design for clarity</strong><small>in code, systems and interfaces</small></p></li>
-            <li><span>03</span><p><strong>Measure the outcome</strong><small>and keep improving it</small></p></li>
-          </ul>
-        </div>
-      </aside>
+      <a href="#experience" class="scroll-cue" aria-label="Scroll to experience"><span class="scroll-cue-line"></span><span>SCROLL TO EXPLORE</span></a>
+      <span class="hero-corner" aria-hidden="true">PORTFOLIO / 2026</span>
     </section>
 
-    <section class="ticker" aria-label="Technology stack">
-      <div class="ticker-track">
-        <span>Python</span><i>·</i><span>C++</span><i>·</i><span>JavaScript</span><i>·</i><span>Django</span><i>·</i><span>SQLite</span><i>·</i><span>RAG</span><i>·</i><span>scikit-learn</span><i>·</i><span>Pandas</span><i>·</i><span>Git</span><i>·</i>
-        <span aria-hidden="true">Python</span><i aria-hidden="true">·</i><span aria-hidden="true">C++</span><i aria-hidden="true">·</i><span aria-hidden="true">JavaScript</span><i aria-hidden="true">·</i><span aria-hidden="true">Django</span><i aria-hidden="true">·</i><span aria-hidden="true">SQLite</span><i aria-hidden="true">·</i><span aria-hidden="true">RAG</span><i aria-hidden="true">·</i><span aria-hidden="true">scikit-learn</span><i aria-hidden="true">·</i><span aria-hidden="true">Pandas</span><i aria-hidden="true">·</i><span aria-hidden="true">Git</span><i aria-hidden="true">·</i>
-      </div>
-    </section>
-
-    <section class="section shell" id="work">
-      <header class="section-header reveal">
-        <div>
-          <span class="section-number">01 / Selected work</span>
-          <h2>Projects built around real questions, not demo prompts.</h2>
-        </div>
-        <p>Each project starts with a concrete problem and is shaped through system design, implementation, testing and iteration.</p>
-      </header>
-
-      <div class="featured-project reveal">
-        <div class="project-copy">
-          <div class="project-kicker"><span>Featured case study</span><span>AI Systems · 2026</span></div>
-          <h3>Local RAG Assistant</h3>
-          <p class="project-summary">A privacy-minded document assistant that processes PDF, DOCX and TXT files locally, retrieves relevant context with embeddings and produces grounded answers without sending documents to a cloud service.</p>
-
-          <div class="project-details">
-            <div>
-              <span>Problem</span>
-              <p>Make document search and question answering useful without giving up local control of the source material.</p>
-            </div>
-            <div>
-              <span>My contribution</span>
-              <p>System architecture, ingestion pipeline, retrieval flow, interface, testing, documentation and final presentation.</p>
-            </div>
-          </div>
-
-          <ul class="tags" aria-label="Technologies used">
-            <li>Python</li><li>Foundry Local</li><li>SQLite</li><li>Embeddings</li><li>Semantic Search</li>
-          </ul>
-
-          <div class="project-links">
-            <a href="https://nilkadakal.github.io/MicrosoftAI_SummerProject/website/" target="_blank" rel="noopener noreferrer">View project <span>↗</span></a>
-            <a href="https://github.com/NilKadakal/MicrosoftAI_SummerProject" target="_blank" rel="noopener noreferrer">Source code <span>↗</span></a>
-          </div>
-        </div>
-
-        <div class="system-visual" aria-label="RAG system architecture illustration">
-          <div class="visual-topbar"><span>pipeline.log</span><span><i></i> running locally</span></div>
-          <div class="pipeline">
-            <div class="pipeline-node"><span>01</span><strong>Ingest</strong><small>PDF · DOCX · TXT</small></div>
-            <div class="pipeline-line"><i></i></div>
-            <div class="pipeline-node active"><span>02</span><strong>Embed</strong><small>local vectors</small></div>
-            <div class="pipeline-line"><i></i></div>
-            <div class="pipeline-node"><span>03</span><strong>Retrieve</strong><small>semantic context</small></div>
-            <div class="pipeline-line"><i></i></div>
-            <div class="pipeline-node"><span>04</span><strong>Generate</strong><small>grounded answer</small></div>
-          </div>
-          <div class="log-lines" aria-hidden="true">
-            <p><time>10:24:03</time><b>INFO</b><span>document loaded</span></p>
-            <p><time>10:24:04</time><b>OK</b><span>12 chunks embedded</span></p>
-            <p><time>10:24:05</time><b>OK</b><span>context retrieved</span></p>
-            <p><time>10:24:06</time><b>DONE</b><span>answer generated locally</span></p>
-          </div>
-        </div>
-      </div>
-
-      <div class="project-grid">
-        <article class="project-card reveal">
-          <div class="card-topline"><span>Data Science · ML</span><span>02</span></div>
-          <h3>Developer Salary Intelligence</h3>
-          <p>Analysis of developer compensation using Stack Overflow and TIOBE data, combining statistical testing, feature engineering and machine-learning models.</p>
-          <div class="metric-panel">
-            <div class="metric-primary"><span>best model R²</span><strong>0.481</strong></div>
-            <div class="metric-row"><span>Ridge + TIOBE</span><i><b style="--value: 96%"></b></i><small>.481</small></div>
-            <div class="metric-row"><span>Ridge</span><i><b style="--value: 84%"></b></i><small>.421</small></div>
-            <div class="metric-row"><span>Random Forest</span><i><b style="--value: 76%"></b></i><small>.383</small></div>
-          </div>
-          <ul class="tags"><li>Python</li><li>Pandas</li><li>scikit-learn</li><li>Statistics</li></ul>
-          <div class="project-links">
-            <a href="https://nilkadakal.github.io/DSA210_NilKadakal/website/" target="_blank" rel="noopener noreferrer">Dashboard <span>↗</span></a>
-            <a href="https://github.com/NilKadakal/DSA210_NilKadakal" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <div class="card-topline"><span>Frontend · Product</span><span>03</span></div>
-          <h3>IES Digital Platform</h3>
-          <p>A responsive digital home for a student society, bringing its events, team, partnerships and identity into one coherent experience.</p>
-          <div class="browser-mockup" aria-hidden="true">
-            <div class="browser-head"><i></i><i></i><i></i><span>ies-club.com</span></div>
-            <div class="browser-body">
-              <div class="browser-nav"></div>
-              <div class="browser-title"></div>
-              <div class="browser-subtitle"></div>
-              <div class="browser-tiles"><i></i><i></i><i></i></div>
-            </div>
-          </div>
-          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Responsive UI</li></ul>
-          <div class="project-links">
-            <a href="https://www.ies-club.com" target="_blank" rel="noopener noreferrer">Visit website <span>↗</span></a>
-          </div>
-        </article>
-      </div>
-
-      <a class="more-work reveal" href="https://github.com/NilKadakal/SpongebobAdventureGame" target="_blank" rel="noopener noreferrer">
-        <span><strong>More work</strong> SpongeBob Adventure — a 2D Python/Pygame escape game built with object-oriented design.</span>
-        <span>View repository ↗</span>
-      </a>
-    </section>
-
-    <section class="section experience-section" id="experience">
+    <section class="section experience-section" id="experience" aria-labelledby="experience-title">
       <div class="shell">
-        <header class="section-header reveal">
-          <div>
-            <span class="section-number">02 / Experience</span>
-            <h2>Engineering, product thinking and leadership.</h2>
-          </div>
-          <p>I’ve worked across software, AI, financial technology, communication and team operations — experiences that shape how I build and collaborate.</p>
-        </header>
-
-        <div class="experience-list reveal">
-          <article class="experience-row">
-            <time>July 2026 — Present</time>
-            <div><span class="company">Akbank</span><h3>Digital Identity & Open Banking Technologies Intern</h3></div>
-            <p>Contributing to product and technology processes within financial technologies, digital identity and the open-banking ecosystem.</p>
-            <div class="row-tags"><span>FinTech</span><span>Open Banking</span></div>
+        <div class="section-heading" data-reveal>
+          <div><span class="section-index">01 <span>/</span> EXPERIENCE</span><h2 id="experience-title">Work <em>experience.</em></h2></div>
+          <p>Building, shipping and learning in engineering teams — across automotive technology, banking, AI and software development.</p>
+        </div>
+        <div class="experience-list">
+          <article class="experience-row" data-reveal>
+            <div class="experience-time"><span>2026</span><small>AUG — SEP</small></div>
+            <div class="experience-main"><div class="experience-head"><span class="eyeline">01 / AUTOMATION & DIGITAL SYSTEMS</span><span class="experience-indicator">RECENT</span></div><h3>Oyak Renault</h3><p class="job-title">Digital Systems Intern</p><p class="experience-description">Designed and deployed an employee offboarding email workflow using Microsoft Power Automate and Microsoft Lists, now used in company operations. Co-developed an AI knowledge-sharing and engagement initiative spanning five countries.</p><div class="skills-tags"><span>Power Automate</span><span>Microsoft Lists</span><span>Workflow automation</span><span>AI engagement</span></div></div>
+            <div class="experience-arrow" aria-hidden="true">↗</div>
           </article>
-
-          <article class="experience-row">
-            <time>June 2026</time>
-            <div><span class="company">Microsoft AI Innovators</span><h3>AI Summer Intern</h3></div>
-            <p>Designed and delivered a document-based RAG assistant using Foundry Local, from architecture and implementation to testing and presentation.</p>
-            <div class="row-tags"><span>AI</span><span>RAG</span><span>Python</span></div>
+          <article class="experience-row" data-reveal>
+            <div class="experience-time"><span>2026</span><small>JUL</small></div>
+            <div class="experience-main"><span class="eyeline">02 / FINTECH & BACKEND</span><h3>Akbank</h3><p class="job-title">Digital Identity & Open Banking Technologies Intern</p><p class="experience-description">Built a local Java/Spring Boot backend simulating digital identity and open-banking workflows, with REST APIs, CRUD operations and a layered architecture. Added JWT authentication and authorization with Oracle SQL; tested API and database flows.</p><div class="skills-tags"><span>Java</span><span>Spring Boot</span><span>JWT</span><span>Oracle SQL</span><span>REST APIs</span></div></div>
+            <div class="experience-arrow" aria-hidden="true">↗</div>
           </article>
-
-          <article class="experience-row">
-            <time>May 2025 — June 2026 </time>
-            <div><span class="company">Sabancı University IES</span><h3>President</h3></div>
-            <p>Leading a 50-person team and managing large-scale events, corporate partnerships and the society’s digital platforms.</p>
-            <div class="row-tags"><span>Leadership</span><span>Operations</span></div>
+          <article class="experience-row" data-reveal>
+            <div class="experience-time"><span>2026</span><small>JUN</small></div>
+            <div class="experience-main"><span class="eyeline">03 / APPLIED ARTIFICIAL INTELLIGENCE</span><h3>Microsoft</h3><p class="job-title">AI Innovators Summer Internship Program · AI Intern</p><p class="experience-description">Explored generative and responsible AI through five technical workshops. Built a local document question-answering assistant using retrieval-augmented generation, and presented the finished system at the program showcase.</p><div class="skills-tags"><span>Python</span><span>RAG</span><span>SQLite</span><span>Embeddings</span><span>Local LLM</span></div></div>
+            <div class="experience-arrow" aria-hidden="true">↗</div>
           </article>
-
-          <article class="experience-row">
-            <time>November 2025 — Present</time>
-            <div><span class="company">Sabancı University</span><h3>Marketing & Corporate Communications Team</h3></div>
-            <p>Contributing to content and communication work for official university social channels reaching more than 60,000 followers.</p>
-            <div class="row-tags"><span>Communication</span><span>Content</span></div>
-          </article>
-
-          <article class="experience-row">
-            <time>January 2025</time>
-            <div><span class="company">Finnovation Software Solutions</span><h3>Software Development Intern</h3></div>
-            <p>Worked on corporate website modernization, frontend implementation and user-experience improvements with Django and Python.</p>
-            <div class="row-tags"><span>Django</span><span>Frontend</span></div>
-          </article>
-
-          <article class="experience-row">
-            <time>2024 — 2026</time>
-            <div><span class="company">Kant Akademi</span><h3>Academic Coach</h3></div>
-            <p>Completed 250+ one-to-one mentoring sessions with 20+ students through structured planning and personalized follow-up.</p>
-            <div class="row-tags"><span>Mentoring</span><span>Planning</span></div>
+          <article class="experience-row" data-reveal>
+            <div class="experience-time"><span>2025</span><small>JAN — FEB</small></div>
+            <div class="experience-main"><span class="eyeline">04 / SOFTWARE DEVELOPMENT</span><h3>Finnovation Software Solutions</h3><p class="job-title">Software Development Intern</p><p class="experience-description">Modernized the company website with Python and Django, redesigned frontend UI/UX and collaborated within a 20-person Agile/Scrum team.</p><div class="skills-tags"><span>Python</span><span>Django</span><span>Frontend</span><span>Agile / Scrum</span></div></div>
+            <div class="experience-arrow" aria-hidden="true">↗</div>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section shell" id="about">
-      <header class="section-header reveal">
-        <div>
-          <span class="section-number">03 / About</span>
-          <h2>Technical depth matters. So does context.</h2>
+    <section class="section projects-section" id="projects" aria-labelledby="projects-title">
+      <div class="shell">
+        <div class="section-heading" data-reveal>
+          <div><span class="section-index">02 <span>/</span> SELECTED PROJECTS</span><h2 id="projects-title">Things I've <em>built.</em></h2></div>
+          <p>Projects that combine technical curiosity with an actual use case — from a live campus platform to local AI and data analysis.</p>
         </div>
-        <p>I care about understanding why a system should exist, who will use it and what a good outcome actually looks like.</p>
-      </header>
-
-      <div class="about-grid">
-        <div class="about-copy reveal">
-          <p>I study Computer Science and Engineering at Sabancı University and pursue a minor in Business Analytics. That combination helps me approach software through engineering, data, product and business perspectives.</p>
-          <p>Beyond coding, leading teams, building partnerships and mentoring students have taught me how to communicate clearly, take ownership and move complex work forward with people.</p>
-
-          <div class="stats">
-            <div><strong>1,000+</strong><span>event participants</span></div>
-            <div><strong>50+</strong><span>corporate partnerships</span></div>
-            <div><strong>250+</strong><span>one-to-one mentoring sessions</span></div>
-          </div>
+        <div class="project-featured" data-reveal>
+          <div class="featured-copy"><span class="eyeline"><i class="live-dot" aria-hidden="true"></i> FEATURED / LIVE PRODUCT</span><p class="project-number">01 — WEB PRODUCT</p><h3>SUClub<span class="period">.</span></h3><p class="feature-lead">A better way to discover what's happening on campus.</p><p class="project-body">Co-developed a live platform that helps Sabancı University students discover clubs and engage with campus life — taking the idea from concept to launch.</p><ul class="project-tech"><li>Product ideation</li><li>Web development</li><li>Launch</li></ul><a class="inline-link" href="https://suclubingo.com/" target="_blank" rel="noopener noreferrer">Visit SUClub <span aria-hidden="true">↗</span></a></div>
+          <div class="suclub-visual" aria-label="Abstract interface preview inspired by a student club discovery platform"><div class="mock-browser"><div class="mock-browser-top"><span class="mock-dots"><i></i><i></i><i></i></span><span>suclubingo.com</span><span>↗</span></div><div class="mock-app"><div class="mock-app-head"><div class="mock-logo">su<span>club</span><i>.</i></div><span>explore clubs&nbsp; ↗</span></div><div class="mock-title">Find your<br><em>community.</em></div><div class="mock-search">⌕ &nbsp;Search clubs, events, interests…</div><div class="mock-cards"><div class="mock-club"><span class="mock-icon">✳</span><b>Connect.</b><small>Explore your interests</small></div><div class="mock-club purple"><span class="mock-icon">↗</span><b>Discover.</b><small>What's happening now</small></div></div></div></div><div class="mock-note">A campus platform, from idea to launch <span>↗</span></div></div>
         </div>
-
-        <div class="toolkit reveal">
-          <div class="toolkit-header"><span>toolkit.yml</span><span>main</span></div>
-          <div class="toolkit-row"><span>languages</span><p>Python, C++, JavaScript</p></div>
-          <div class="toolkit-row"><span>backend</span><p>Django, SQLite, REST</p></div>
-          <div class="toolkit-row"><span>ai_data</span><p>RAG, embeddings, Pandas, scikit-learn, statistics</p></div>
-          <div class="toolkit-row"><span>frontend</span><p>Semantic HTML, modern CSS, responsive interfaces</p></div>
-          <div class="toolkit-row"><span>strengths</span><p>Product thinking, leadership, communication, ownership</p></div>
-          <div class="toolkit-footer"><span><i></i> continuously learning</span><span>UTF-8</span></div>
+        <div class="project-grid">
+          <article class="project-card" data-reveal><div class="project-card-head"><span>02 / AI & SYSTEMS</span><span>JUN 2026</span></div><div class="rag-visual" aria-hidden="true"><div class="rag-terminal-head"><span>local_rag.pipeline</span><span class="status-dot"></span></div><div class="rag-flow"><div>DOCUMENTS<small>PDF · DOCX · TXT</small></div><span>→</span><div>EMBEDDINGS<small>local vectors</small></div><span>→</span><div>RETRIEVAL<small>grounded answer</small></div></div><p><span>✓</span> retrieval completed locally</p></div><div class="project-card-content"><h3>Local RAG Assistant</h3><p>Private, fully local document Q&A with Python, SQLite, semantic retrieval and a local language model.</p><div class="project-card-footer"><span>Python / Foundry Local / SQLite</span><a href="https://github.com/NilKadakal/MicrosoftAI_SummerProject" aria-label="View Local RAG Assistant source code" target="_blank" rel="noopener noreferrer">View project ↗</a></div></div></article>
+          <article class="project-card" data-reveal style="--reveal-delay:90ms"><div class="project-card-head"><span>03 / DATA SCIENCE</span><span>MAY 2026</span></div><div class="data-visual" aria-hidden="true"><div class="data-plot-heading"><span>developer_salary / insights</span><span>↗</span></div><div class="data-chart"><div><span>Country</span><i style="--w:89%"></i></div><div><span>Experience</span><i style="--w:76%"></i></div><div><span>Tech stack</span><i style="--w:44%"></i></div><div><span>Education</span><i style="--w:27%"></i></div></div><span class="plot-caption">Illustrative visual · not model coefficients</span></div><div class="project-card-content"><h3>Developer Salary Intelligence</h3><p>Studied the drivers of developer compensation using the 2024 Stack Overflow Survey, TIOBE data and machine learning; built an interactive salary estimator.</p><div class="project-card-footer"><span>Python / EDA / Machine Learning</span><a href="https://github.com/NilKadakal/DSA210_NilKadakal" aria-label="View Developer Salary Intelligence source code" target="_blank" rel="noopener noreferrer">View project ↗</a></div></div></article>
+          <article class="project-card project-card-wide" data-reveal><div class="project-card-head"><span>04 / RESEARCH & STRATEGY</span><span>JAN 2026</span></div><div class="research-content"><div><span class="research-marker">≋</span><h3>AI-Driven Decisions in Business and Operations</h3></div><div><p>An academic research project examining successful and unsuccessful AI adoption across business sectors, with a responsible implementation framework centered on data quality, transparency and human oversight.</p><span class="research-label">Research · Responsible AI · Business systems</span></div></div></article>
         </div>
       </div>
     </section>
 
-    <section class="contact-section" id="contact">
-      <div class="shell contact-inner reveal">
-        <div>
-          <span class="section-number">04 / Contact</span>
-          <h2>Have an interesting problem to solve?</h2>
-          <p>I’m open to internships, software and AI projects, research collaborations and conversations with people building thoughtful products.</p>
+    <section class="section beyond-section" id="beyond" aria-labelledby="beyond-title">
+      <div class="shell">
+        <div class="section-heading" data-reveal>
+          <div><span class="section-index">03 <span>/</span> LEADERSHIP & VOLUNTEERING</span><h2 id="beyond-title">Extracurricular <em>activities.</em></h2></div>
+          <p>Teams, mentoring and communities have shaped how I lead, communicate and build with other people.</p>
         </div>
-        <div class="contact-actions">
-          <a class="contact-email" href="mailto:nilkadakal01@gmail.com">nilkadakal01@gmail.com <span>↗</span></a>
-          <div>
-            <a href="https://www.linkedin.com/in/nilkadakal/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-            <a href="https://github.com/NilKadakal" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-          </div>
+        <div class="impact-strip" data-reveal><div><strong>50<span>+</span></strong><span>team members led</span></div><div><strong>1,000<span>+</span></strong><span>event participants</span></div><div><strong>250<span>+</span></strong><span>mentoring sessions</span></div><div><strong>400K<span>+</span></strong><span>digital interactions</span></div></div>
+        <div class="beyond-list">
+          <article class="beyond-item" data-reveal><div class="beyond-dates">JUN 2025 — JUN 2026</div><div class="beyond-content"><div class="beyond-heading"><h3>President, Industrial Engineering Society</h3><span class="beyond-organization">Sabancı University</span></div><p>Led a 50+ member team, organized career events for 1,000+ attendees, secured 50+ sponsorships and built the club website.</p><a class="inline-link" href="https://www.ies-club.com/" target="_blank" rel="noopener noreferrer">Explore IES website ↗</a></div><span class="beyond-symbol" aria-hidden="true">01</span></article>
+          <article class="beyond-item" data-reveal><div class="beyond-dates">SEP 2025 — PRESENT</div><div class="beyond-content"><div class="beyond-heading"><h3>Mentor, University Mentorship Program</h3><span class="beyond-organization">Sabancı University</span></div><p>Support first-year students through academic and social transitions, helping them create personalized plans for their university experience.</p></div><span class="beyond-symbol" aria-hidden="true">02</span></article>
+          <article class="beyond-item" data-reveal><div class="beyond-dates">OCT 2025 — PRESENT</div><div class="beyond-content"><div class="beyond-heading"><h3>Marketing & Institutional Communications</h3><span class="beyond-organization">Sabancı University</span></div><p>Create data-informed content for the university's official Instagram and TikTok channels, reaching an audience of 60,000+ followers.</p></div><span class="beyond-symbol" aria-hidden="true">03</span></article>
+          <article class="beyond-item" data-reveal><div class="beyond-dates">APR 2024 — FEB 2026</div><div class="beyond-content"><div class="beyond-heading"><h3>Academic Coach & Mentor</h3><span class="beyond-organization">Kant Akademi</span></div><p>Coached more than 20 students through 250+ one-on-one sessions focused on academic planning and university entrance preparation.</p></div><span class="beyond-symbol" aria-hidden="true">04</span></article>
         </div>
       </div>
     </section>
+
+    <section class="section about-section" id="about" aria-labelledby="about-title">
+      <div class="shell about-layout">
+        <div data-reveal><span class="section-index">04 <span>/</span> A LITTLE MORE ABOUT ME</span><h2 id="about-title">Curious by<br>default<span class="period">.</span></h2><p class="about-intro">I enjoy the space between technical detail and human context — understanding a problem deeply, then turning that understanding into something useful.</p><p class="about-copy">I'm pursuing a B.Sc. in Computer Science and Engineering at Sabancı University, with a minor in <strong>Decision and Behavior</strong>. My interests range from backend architecture and data to AI-powered applications, product thinking and how people interact with technology.</p><div class="education-stamp"><span>EDUCATION</span><strong>Sabancı University</strong><small>B.Sc. Computer Science & Engineering · 2023—Present</small><small>Decision and Behavior minor · Dean's Honor List · GPA 3.32/4.00</small></div></div>
+        <aside class="toolbox" data-reveal style="--reveal-delay:120ms" aria-label="Technical toolkit"><div class="toolbox-top"><span>toolkit.yaml</span><span>◎ &nbsp; always learning</span></div><div class="toolbox-body"><div class="toolkit-group"><span class="toolkit-key">backend:</span><p>Java, Python, C++, Spring Boot,<br>REST APIs, SQL, Django</p></div><div class="toolkit-group"><span class="toolkit-key">ai_and_data:</span><p>RAG, LLMs, embeddings,<br>Foundry Local, data science</p></div><div class="toolkit-group"><span class="toolkit-key">automation:</span><p>Power Automate, Microsoft Lists,<br>workflow design</p></div><div class="toolkit-group"><span class="toolkit-key">tools_and_concepts:</span><p>Git, Bruno, Flutter, OOP,<br>algorithms, Agile/Scrum</p></div><div class="toolkit-group"><span class="toolkit-key">languages:</span><p>Turkish / native<br>English / advanced</p></div></div><div class="toolbox-bottom"><span class="dot" aria-hidden="true"></span><span>Growing the stack, one project at a time.</span></div></aside>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title"><div class="shell contact-layout" data-reveal><div><span class="contact-overline">05 / WHAT'S NEXT?</span><h2 id="contact-title">Let's make<br><em>something matter.</em></h2><p>Interested in collaborating, discussing a project or just exchanging ideas? I'd love to hear from you.</p></div><div class="contact-right"><a href="mailto:nilkadakal01@gmail.com" class="email-link">nilkadakal01@gmail.com <span>↗</span></a><div class="contact-socials"><a href="https://www.linkedin.com/in/nilkadakal/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/NilKadakal" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div></div></section>
   </main>
-
-  <footer class="footer shell">
-    <p>© <span id="year">2026</span> Nil Kadakal. Designed and built with HTML, CSS and JavaScript.</p>
-    <a href="#top">Back to top ↑</a>
-  </footer>
-
-  <script src="script.js?v=3.0" defer></script>
+  <footer class="site-footer shell"><p>© <span id="year">2026</span> Nil Kadakal. Built with intention.</p><a href="#top">Back to top ↑</a><span>ISTANBUL, TÜRKİYE · <span id="clock">GMT+3</span></span></footer>
+  <script src="script.js?v=5.0" defer></script>
 </body>
 </html>
